@@ -1,0 +1,15 @@
+{
+ "name": "Cap League",
+ "short_name": "Cap League",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#17120f",
+ "theme_color": "#17120f",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
